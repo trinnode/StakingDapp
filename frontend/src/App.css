@@ -1,0 +1,254 @@
+/* Global styles for Staking Rewards dApp */
+/* Uses monospace font with black, orange, and green colors only */
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Courier New', Courier, monospace;
+  background-color: #000000;
+  color: #ffffff;
+  line-height: 1.6;
+  min-height: 100vh;
+}
+
+.app {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 20px;
+}
+
+/* Header styles */
+.header {
+  text-align: center;
+  margin-bottom: 40px;
+  padding: 20px 0;
+  border-bottom: 2px solid #ff8800;
+}
+
+.header h1 {
+  color: #ff8800;
+  font-size: 2.5rem;
+  margin-bottom: 10px;
+}
+
+.header p {
+  color: #ffffff;
+  font-size: 1.1rem;
+}
+
+/* Wallet connection section */
+.wallet-section {
+  background-color: #1a1a1a;
+  border: 2px solid #ff8800;
+  padding: 20px;
+  margin-bottom: 30px;
+  text-align: center;
+}
+
+.connect-button {
+  background-color: #ff8800;
+  color: #000000;
+  border: none;
+  padding: 12px 24px;
+  font-family: inherit;
+  font-size: 1rem;
+  cursor: pointer;
+  border-radius: 0;
+}
+
+.connect-button:hover {
+  background-color: #cc6600;
+}
+
+.wallet-info {
+  color: #00ff00;
+  margin-top: 15px;
+}
+
+/* Main content grid */
+.main-content {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 30px;
+  margin-bottom: 30px;
+}
+
+/* Card styles */
+.card {
+  background-color: #1a1a1a;
+  border: 2px solid #333333;
+  padding: 25px;
+}
+
+.card h2 {
+  color: #ff8800;
+  margin-bottom: 20px;
+  font-size: 1.5rem;
+}
+
+/* Form styles */
+.form-group {
+  margin-bottom: 20px;
+}
+
+.form-group label {
+  display: block;
+  margin-bottom: 8px;
+  color: #ffffff;
+  font-weight: bold;
+}
+
+.form-group input {
+  width: 100%;
+  padding: 12px;
+  background-color: #000000;
+  border: 2px solid #333333;
+  color: #ffffff;
+  font-family: inherit;
+  font-size: 1rem;
+}
+
+.form-group input:focus {
+  outline: none;
+  border-color: #ff8800;
+}
+
+/* Button styles */
+.button-primary {
+  background-color: #00ff00;
+  color: #000000;
+  border: none;
+  padding: 12px 24px;
+  font-family: inherit;
+  font-size: 1rem;
+  cursor: pointer;
+  width: 100%;
+  margin-bottom: 10px;
+}
+
+.button-primary:hover {
+  background-color: #00cc00;
+}
+
+.button-secondary {
+  background-color: #ff8800;
+  color: #000000;
+  border: none;
+  padding: 12px 24px;
+  font-family: inherit;
+  font-size: 1rem;
+  cursor: pointer;
+  width: 100%;
+}
+
+.button-secondary:hover {
+  background-color: #cc6600;
+}
+
+.button-disabled {
+  background-color: #333333;
+  color: #666666;
+  cursor: not-allowed;
+}
+
+/* Stats display */
+.stats-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 15px;
+  margin-bottom: 20px;
+}
+
+.stat-item {
+  background-color: #000000;
+  border: 1px solid #333333;
+  padding: 15px;
+  text-align: center;
+}
+
+.stat-label {
+  color: #ffffff;
+  font-size: 0.9rem;
+  margin-bottom: 5px;
+}
+
+.stat-value {
+  color: #00ff00;
+  font-size: 1.2rem;
+  font-weight: bold;
+}
+
+/* Transaction status */
+.transaction-status {
+  margin-top: 20px;
+  padding: 15px;
+  border-left: 4px solid #ff8800;
+  background-color: #2a2a2a;
+}
+
+.status-pending {
+  border-left-color: #ff8800;
+  color: #ff8800;
+}
+
+.status-success {
+  border-left-color: #00ff00;
+  color: #00ff00;
+}
+
+.status-error {
+  border-left-color: #ff0000;
+  color: #ff0000;
+}
+
+/* Loading spinner */
+.loading {
+  display: inline-block;
+  width: 20px;
+  height: 20px;
+  border: 3px solid #333333;
+  border-radius: 50%;
+  border-top-color: #ff8800;
+  animation: spin 1s ease-in-out infinite;
+}
+
+@keyframes spin {
+  to { transform: rotate(360deg); }
+}
+
+/* Error messages */
+.error-message {
+  color: #ff0000;
+  background-color: #330000;
+  border: 1px solid #ff0000;
+  padding: 10px;
+  margin-top: 10px;
+}
+
+/* Success messages */
+.success-message {
+  color: #00ff00;
+  background-color: #003300;
+  border: 1px solid #00ff00;
+  padding: 10px;
+  margin-top: 10px;
+}
+
+/* Responsive design */
+@media (max-width: 768px) {
+  .main-content {
+    grid-template-columns: 1fr;
+  }
+  
+  .stats-grid {
+    grid-template-columns: 1fr;
+  }
+  
+  .header h1 {
+    font-size: 2rem;
+  }
+}

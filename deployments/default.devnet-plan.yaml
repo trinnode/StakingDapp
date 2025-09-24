@@ -1,0 +1,9 @@
+# Deployment for devnet
+[[plan.batches]]
+id = 0
+[[plan.batches.transactions]]
+contract-publish.contract-name = "staking-rewards"
+contract-publish.expected-sender = "ST1PQHQKV0RJXZFY1DGX8MNSNYVE3VGZJSRTPGZGM"
+contract-publish.cost = 59780
+contract-publish.path = "contracts/staking-rewards.clar"
+contract-publish.anchor-block-only = true

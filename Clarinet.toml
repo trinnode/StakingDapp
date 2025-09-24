@@ -1,0 +1,20 @@
+[project]
+name = "staking-rewards"
+description = "A Stacks token staking and rewards dApp"
+authors = []
+telemetry = false
+cache_dir = "./.clarinet"
+requirements = []
+
+[contracts.staking-rewards]
+path = "contracts/staking-rewards.clar"
+clarinet_version = "1"
+
+[repl.analysis]
+passes = ["check_checker"]
+
+[repl.analysis.check_checker]
+strict = false
+trusted_sender = false
+trusted_caller = false
+callee_filter = false
